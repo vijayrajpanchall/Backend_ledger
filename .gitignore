@@ -1,0 +1,97 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.tmp
+.pnpm-debug.log*
+
+# Environment files (local only - keep .env.example in repo)
+.env
+.env.local
+.env.*.local
+
+# Build / output
+dist/
+build/
+out/
+lib/
+tmp/
+temp/
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Next.js / Nuxt / Gatsby / Vite / Parcel
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.svelte-kit/
+vite-env.d.ts
+
+# Serverless / Functions
+.serverless/
+.vercel/
+.vercel_build_output/
+.netlify/
+firebase-debug.log
+
+# Logs and runtime files
+*.log
+logs/
+pids/
+*.pid
+*.seed
+*.pid.lock
+*.tgz
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs / editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~.nib
+
+# Yarn v2/v3 (if using Yarn PnP)
+.pnp/
+.pnp.js
+.pnp.cjs
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Testing / tooling caches
+.cache/
+jest-cache/
+jest/
+coverage/
+eslintcache
+rollup.cache
+.cypress/
+cypress/videos/
+cypress/screenshots/
+
+# Misc
+.node_repl_history
+*.local
+*.log.*
+*.DS_Store
+
+# Keep lockfiles and example env in repo (uncomment if you prefer ignoring them)
+# yarn.lock
+# package-lock.json
+# pnpm-lock.yaml
+# .env.example
